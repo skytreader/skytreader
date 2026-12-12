@@ -20,4 +20,6 @@ Professional Pitch, see [my resume](https://github.com/skytreader/chad-cv).
 
 [![My GitHub Unwrapped](https://gh-unwrapped.com/u/skytreader/badge)](https://gh-unwrapped.com/u/skytreader)
 
+[My Github Unwrapped](./skytreader-github-unwrapped.png)
+
 :guitar: :martial_arts_uniform: :bicyclist: :paintbrush: :camera: :telescope:
