@@ -16,4 +16,8 @@ also pride myself on my humility and modesty. :stuck_out_tongue_winking_eye:
 If you are looking for the no-holds-barred, more-boring version of my Personal
 Professional Pitch, see [my resume](https://github.com/skytreader/chad-cv).
 
+## Shinies :sparkles: :heart_eyes:
+
+[![My GitHub Unwrapped](https://gh-unwrapped.com/u/skytreader/badge)](https://gh-unwrapped.com/u/skytreader)
+
 :guitar: :martial_arts_uniform: :bicyclist: :paintbrush: :camera: :telescope:
